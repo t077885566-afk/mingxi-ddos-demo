@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#b9c8c2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>明希保全｜15 秒結帳挑戰</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="shield" viewBox="0 0 44 50"><path d="M22 1 42 8v16c0 13-8 21-20 25C10 45 2 37 2 24V8Z" fill="#4fe0a4"/><path d="M22 6 37.5 11.500V24c0 10-6 16.5-15.5 20Z" fill="#fff" opacity=".35"/><path d="m13 25 7 7 12-14" fill="none" stroke="#06402d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<main id="app">
+  <canvas id="game" role="img" aria-label="便利商店：從下方門口走到上方結帳櫃台"></canvas>
+
+  <header id="hud">
+    <div class="brand"><svg aria-hidden="true"><use href="#shield"/></svg>明希保全</div>
+    <div class="clock"><div><b id="timer">15.0</b><span>秒</span></div><div class="track"><div id="bar"></div></div></div>
+    <div class="right">
+      <div class="crowd">占位人潮<b id="count">0</b><i id="state">壅塞</i></div>
+      <button id="restart" aria-label="重新開始"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.800L4 8.500M4 3.500v5h5"/></svg></button>
+    </div>
+  </header>
+
+  <div id="toast" role="status"></div>
+  <div id="keysHint"><div><kbd>方向鍵</kbd><kbd>WASD</kbd>移動</div><div><kbd>空白鍵</kbd>推擠</div><div><kbd>E</kbd>明希保全</div></div>
+  <div id="stick" aria-hidden="true"><div id="knob"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.5 4.500h-7zM12 22l-3.5-4.500h7zM2 12l4.5-3.500v7zM22 12l-4.5 3.500v-7z"/></svg></div></div>
+  <div id="actions">
+    <button id="push" aria-label="推擠" disabled><span id="pushCd">推擠</span></button>
+    <button id="guard" disabled><svg aria-hidden="true"><use href="#shield"/></svg><span><b>明希保全</b><small id="guardNote">疏散人潮</small></span></button>
+    <div id="nudge">擠不過去？按這裡</div>
+  </div>
+
+  <div id="overlay" data-kind="ready">
+    <div class="dialog">
+      <div id="overLabel">15 秒結帳挑戰</div>
+      <h1 id="overTitle">走到櫃台，完成結帳</h1>
+      <p id="overText">店裡擠滿了只占位、不買東西的人。自己硬擠幾乎不可能過關，按下「明希保全」就能疏散人潮。</p>
+      <button id="start" disabled>載入中…</button>
+      <p id="touchHint" hidden>左手拖曳移動，右手按技能</p>
+      <details id="about"><summary>這跟 DDoS 有什麼關係？</summary><p>櫃台是網站服務，白色人潮是大量無效請求，你是真正的使用者。DDoS 防護會辨識並濾除異常流量，讓正常請求得到服務。</p><p>本遊戲為教育情境示意，不會傳送任何攻擊流量；實際防護效果依攻擊類型與服務配置而異。</p></details>
+    </div>
+  </div>
+</main>
+<script>/*JS*/</script>
+</body>
+</html>

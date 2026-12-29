@@ -1,0 +1,14 @@
+{
+  "name": "mingxi-ddos-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "models": "python3 art/build_models.py",
+    "test": "node test-game.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "^0.170.0"
+  }
+}
